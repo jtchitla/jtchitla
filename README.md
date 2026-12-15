@@ -12,7 +12,15 @@ I'm the founder of **My Pal Bob**, a company that makes AI operating software fo
 
 The product code is private because it holds client data.
 
+#### Right now
+
+- Moving the Raleigh studio fully onto CasaBob in January 2027
+- Building See it into both Design Bob and Tile Bob
+- Open to software engineering, AI and product internships now, and full-time roles after I graduate in May 2027
+
 #### Tools I work with
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat&logo=openai&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 
 TypeScript · SQL · PostgreSQL · REST APIs · webhooks · Stripe · Google OAuth 2.0 · OpenAI API · OpenRouter · LLM agents · Render · Git and GitHub · Claude Code · Codex · Cursor
 
