@@ -18,4 +18,4 @@ TypeScript · SQL · PostgreSQL · REST APIs · webhooks · Stripe · Google OAu
 
 #### Find me
 
-[LinkedIn](https://www.linkedin.com/in/joey-chitla-6435b4335) · [Wellfound](https://wellfound.com/u/joey-chitla)
+[LinkedIn](https://www.linkedin.com/in/joeychitla) · [Wellfound](https://wellfound.com/u/joey-chitla)
