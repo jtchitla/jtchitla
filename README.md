@@ -2,7 +2,7 @@ I'm Joey Chitla, a computer science student at the University of Arkansas at Pin
 
 **Projects**
 
-- **[My Pal Bob](https://mypalbob.com):** Software for design studios and trade shops. It tracks clients, orders and payments, and uses AI to draft emails, proposals and invoices. Live with one interior design studio since December 2026. Tile and cabinet versions are in development. The code is private.
+- **[My Pal Bob](https://mypalbob.com):** I help trade shops and design studios become AI native. AI can't build on what it can't see well. So I pull the data together first. The software tracks clients, orders and payments, and uses AI to draft emails, proposals and invoices. Live with one interior design studio since December 2026. Tile and cabinet versions are in development. The code is private.
 - **[MyBons.ai](https://apps.apple.com/us/app/mybons-ai/id6758892243):** A journaling app for iPhone, on the App Store since March 2026.
 
 **Tools**
